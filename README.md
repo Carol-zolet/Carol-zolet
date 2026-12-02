@@ -1,42 +1,32 @@
-## Olá, eu sou a Caroline (Carol) Zolet 👋
+# Olá, eu sou a Caroline (Carol) Zolet 👋
 
-Desenvolvedora em formação (ADS - PUCRS), construindo uma trajetória focada em
-**Rust**, **back-end** e **segurança / IA**.
+Desenvolvedora full-stack, formada em Análise e Desenvolvimento de Sistemas (PUCRS), com foco em **back-end, segurança de aplicações e IA**. Meu objetivo de carreira é segurança ofensiva e AI Red Team, e estou construindo isso em público.
 
-🔭 **No momento:** bootcamp Rust Fullstack (Santander/DIO)
-🌱 **Foco de carreira:** cibersegurança, LLM Security e AI Red Team
-📍 Nova Prata, RS
+📍 Nova Prata, RS · 🔭 Estudando: LLM Security, OWASP LLM Top 10, Rust
 
----
+## 🚀 Projetos em destaque
 
-### 🚀 Projetos em destaque
+**[fraud-platform](https://github.com/Carol-zolet/fraud-platform)**: detecção de fraude em tempo real com microsserviços, Kafka e XGBoost; JWT, auditoria em PostgreSQL e CI/CD. `NestJS` `FastAPI` `Kafka` `Docker`
 
-**AmigodoTEA** — App de apoio a pessoas com TEA, em parceria com o Instituto Círculo TEAmo.
-Monorepo com três serviços: mobile (React Native + Expo), API (NestJS) e IA com
-arquitetura RAG. 🏆 Reconhecido no Pitch Day PUCRS Online 2026.
-`React Native` `NestJS` `RAG` `TypeScript` `Python`
+**notification-service**: serviço de notificações com hardening de segurança (CORS, rate limiting, helmet, validação de entrada, sanitização de erros). `Node.js` `TypeScript`
 
-**Carteira de Investimentos (Rust)** — Aplicação fullstack do desafio DIO/Santander.
-Back-end em Axum + SQLx + PostgreSQL, templates com Askama.
-[Ver repositório »](https://github.com/Carol-zolet/rust-fullstack-carteira-investimentos)
-`Rust` `Axum` `PostgreSQL`
+**[pipeline-pagamentos-confluent](https://github.com/Carol-zolet/pipeline-pagamentos-confluent)**: pipeline de pagamentos em tempo real, Postgres → CDC → Confluent Cloud → Flink SQL. `Kafka` `Flink` `PostgreSQL`
 
-**Automação de RH (26fit)** — Sistema em produção que automatiza processos de RH,
-com mais de 175 deploys e manutenção contínua. `Node.js` `TypeScript`
+**AmigodoTEA**: app de apoio a pessoas com TEA, com o Instituto Círculo TEAmo. Monorepo com mobile (React Native), API (NestJS) e IA com RAG. 🏆 Reconhecido no Pitch Day PUCRS Online 2026. `React Native` `NestJS` `RAG`
 
-**Academic RAG** — Assistente de IA com RAG para suporte acadêmico em ADS.
-`RAG` `Node.js` `IA`
+**[MedidaCerta](https://github.com/Carol-zolet/medidacerta-api)**: aplicação web com API NestJS e front-end React. `NestJS` `React`
 
----
+## 🔬 Pesquisa
 
-### 🛠️ Tecnologias
+Pesquisadora voluntária na PUCRS: análise temática reflexiva assistida por LLMs da comunidade r/ADHD_Programmers.
 
-**Linguagens:** Rust · TypeScript · JavaScript · Python · C#
-**Back-end:** Axum · NestJS · Node.js · PostgreSQL
+## 🛠️ Tecnologias
+
+**Linguagens:** TypeScript · JavaScript · Python · Rust · C#
+**Back-end:** NestJS · Node.js · FastAPI · Axum · PostgreSQL · Kafka
 **Mobile:** React Native · Expo
-**IA / Segurança:** RAG · LLM Security (em estudo) · OWASP LLM Top 10
+**IA / Segurança:** RAG · OWASP Top 10 · OWASP LLM Top 10 (em estudo) · CI/CD seguro
 
----
+## 📫 Contato
 
-### 📫 Contato
 [LinkedIn](https://www.linkedin.com/in/carolinezolet0516/) · carolinezolet@gmail.com
